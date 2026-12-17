@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sedona Open Now (prototype)</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <h1>Sedona <span>Open Now</span></h1>
+    <p class="note">Prototype &middot; public OpenStreetMap listings</p>
+  </header>
+
+  <div id="map" role="application" aria-label="Map of food and drink places in Sedona"></div>
+
+  <aside id="tourcard" class="tourcard" aria-live="polite" hidden></aside>
+
+  <section class="panel" aria-label="Choose a day and time">
+    <div id="days" class="days" role="group" aria-label="Day of week"></div>
+
+    <div class="time-row">
+      <label for="time" class="time-label" id="time-label">5:00 PM</label>
+      <div class="track">
+        <input id="time" type="range" min="0" max="1435" step="5" value="1020" aria-describedby="sunset-label">
+        <span id="sunset-tick" class="sunset-tick" hidden aria-hidden="true"></span>
+      </div>
+    </div>
+
+    <div class="row">
+      <button id="btn-now" type="button">Now</button>
+      <button id="btn-sunset" type="button" hidden><span id="sunset-label">Sunset</span></button>
+      <button id="btn-tour" type="button" hidden class="primary">&#9654; Play evening tour</button>
+      <button id="btn-tour-exit" type="button" hidden>Exit tour</button>
+    </div>
+
+    <div id="filters" class="filters" role="group" aria-label="Highlight sample sponsors" hidden></div>
+    <p id="counts" class="counts" aria-live="polite"></p>
+
+    <p class="legend">
+      <span><i class="dot open"></i>Open</span>
+      <span><i class="dot closed"></i>Closed</span>
+      <span><i class="dot unknown"></i>Hours not listed</span>
+      <span><i class="dot sponsor"></i>Sample sponsor</span>
+      <span><i class="dash"></i>Approximate route</span>
+    </p>
+    <p class="credit">Place data &copy; OpenStreetMap contributors; hours are as listed there and may be out of date. Sample sponsors, their hours and specials are fictional.</p>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5/dist/maplibre-gl.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/suncalc@1.9.0/suncalc.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

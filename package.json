@@ -1,0 +1,16 @@
+{
+  "name": "sedona-open-now",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node fetch-places.mjs",
+    "serve": "python -m http.server 8080",
+    "build-demo": "node build-demo.mjs",
+    "route": "node fetch-route.mjs"
+  },
+  "dependencies": {
+    "opening_hours": "^3.16.0"
+  },
+  "description": "Prototype: a time-aware 'open now' map with a play-button evening tour"
+}

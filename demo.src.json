@@ -1,0 +1,87 @@
+{
+  "note": "FICTIONAL sample sponsors for a private demo. Names, hours, specials and music are invented. Approximate positions get snapped to the nearest real OpenStreetMap food/drink place by build-demo.mjs so the dots land on real streets. Hours use OpenStreetMap opening_hours syntax.",
+  "sponsors": [
+    {
+      "id": "s1", "name": "Copper Ridge Tap House", "kind": "Bar & grill", "near": [34.8699, -111.7607],
+      "hours": "Mo-Su 11:00-22:00", "kitchen": "Mo-Su 11:00-21:00",
+      "happy": "Mo-Fr 15:00-17:30; Sa,Su 14:00-17:00", "music": "Fr,Sa 18:00-21:00",
+      "special": "Half-price flights during happy hour.",
+      "blurb": "Uptown patio with a view of the red rocks."
+    },
+    {
+      "id": "s2", "name": "Juniper & Rye", "kind": "Restaurant", "near": [34.8688, -111.762],
+      "hours": "Tu-Su 11:30-21:00", "kitchen": "Tu-Su 11:30-20:30",
+      "happy": "", "music": "",
+      "special": "Chef's tasting menu on Thursdays.",
+      "blurb": "Seasonal Southwest cooking, closed Mondays."
+    },
+    {
+      "id": "s3", "name": "Agave & Ember", "kind": "Mexican restaurant", "near": [34.859, -111.7639],
+      "hours": "Mo-Su 11:00-21:30", "kitchen": "Mo-Su 11:00-21:00",
+      "happy": "Mo-Su 15:00-18:00", "music": "Su 16:00-19:00",
+      "special": "Two-for-one margaritas at happy hour.",
+      "blurb": "Courtyard seating near the creek."
+    },
+    {
+      "id": "s4", "name": "Red Mesa Brewing", "kind": "Brewery", "near": [34.8513, -111.763],
+      "hours": "Mo-Su 12:00-21:00", "kitchen": "Mo-Su 12:00-20:00",
+      "happy": "Mo-Fr 16:00-18:00", "music": "Sa 17:00-20:00",
+      "special": "New seasonal pour every Friday.",
+      "blurb": "Small-batch beer, food trucks on weekends."
+    },
+    {
+      "id": "s5", "name": "Sunset Ridge Wine Bar", "kind": "Wine bar", "near": [34.866, -111.787],
+      "hours": "We-Mo 14:00-22:00", "kitchen": "We-Mo 16:00-21:00",
+      "happy": "We-Mo 16:00-18:00", "music": "Fr 19:00-21:30",
+      "special": "Wine flight and cheese board, $24.",
+      "blurb": "Closed Tuesdays. Quiet West Sedona spot."
+    },
+    {
+      "id": "s6", "name": "Canyon Coffee Collective", "kind": "Cafe", "near": [34.868, -111.78],
+      "hours": "Mo-Su 06:30-15:00", "kitchen": "Mo-Su 07:00-14:00",
+      "happy": "", "music": "",
+      "special": "Free pastry with any large drink before 8 AM.",
+      "blurb": "Locally roasted coffee and breakfast."
+    },
+    {
+      "id": "s7", "name": "Dry Creek Cantina", "kind": "Bar & grill", "near": [34.867, -111.804],
+      "hours": "Mo-Su 11:00-23:00", "kitchen": "Mo-Su 11:00-21:30",
+      "happy": "Mo-Su 16:00-18:00", "music": "Sa 17:00-20:00",
+      "special": "Taco Tuesday, $3 tacos.",
+      "blurb": "Big patio, dog friendly."
+    },
+    {
+      "id": "s8", "name": "Spire Rooftop Lounge", "kind": "Cocktail bar", "near": [34.8703, -111.76],
+      "hours": "Th-Mo 16:00-24:00", "kitchen": "Th-Mo 17:00-22:00",
+      "happy": "Th-Mo 16:00-18:00", "music": "Fr,Sa 20:00-23:00",
+      "special": "Sunset cocktail menu.",
+      "blurb": "Rooftop views. Closed Tuesday and Wednesday."
+    },
+    {
+      "id": "s9", "name": "Bell Rock Taproom", "kind": "Taproom", "near": [34.779, -111.764],
+      "hours": "Mo-Su 12:00-23:00", "kitchen": "Mo-Su 12:00-21:00",
+      "happy": "Mo-Su 16:00-18:00", "music": "Th-Su 19:00-22:00",
+      "special": "Live music with no cover, Thursday to Sunday.",
+      "blurb": "Kitchen closes earlier than the bar."
+    },
+    {
+      "id": "s10", "name": "Oak Creek Smokehouse", "kind": "Barbecue", "near": [34.78, -111.762],
+      "hours": "Mo-Su 11:00-22:00", "kitchen": "Mo-Su 11:00-21:30",
+      "happy": "Mo-Fr 14:00-17:00", "music": "Fr,Sa 18:00-21:00",
+      "special": "Brisket plate special after 5 PM.",
+      "blurb": "Casual counter service in the Village of Oak Creek."
+    }
+  ],
+  "tour": {
+    "name": "Saturday sunset crawl",
+    "day": 5,
+    "start": "15:45",
+    "end": "21:00",
+    "stops": [
+      { "sponsor": "s1", "arrive": "16:00", "depart": "16:40", "next": { "mode": "shuttle", "label": "Shuttle ride, Uptown to Tlaquepaque" } },
+      { "sponsor": "s3", "arrive": "17:05", "depart": "17:55", "next": { "mode": "drive", "label": "Drive south on SR 179" } },
+      { "sponsor": "s9", "arrive": "18:30", "depart": "19:50", "next": { "mode": "walk", "label": "Short walk" } },
+      { "sponsor": "s10", "arrive": "20:00", "depart": "21:00", "next": null }
+    ]
+  }
+}
